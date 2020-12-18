@@ -1,8 +1,9 @@
 Welcome to the Category_WebApp wiki!
 This app is build for learning purpose. This is a simple Create, Retrieve, Update and Delete App.
 
-**Version 1.0**\n
-//In version 1.0 app is build using react js framework. State and props are connected in multiple files.
+**Version 1.0**
+
+//In version 1.0 app is build using react js framework. States are connected in multiple files.
 
 
 App contains a Form(with validation) which can be used for add new product and update or delete existing products.
